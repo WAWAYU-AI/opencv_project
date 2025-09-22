@@ -1,0 +1,39 @@
+# ---- CMake ----
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# ---- 编译产物 ----
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.a
+*.lib
+*.pdb
+
+# ---- VSCode ----
+.vscode/
+*.code-workspace
+
+# ---- 其他 IDE 临时文件 ----
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---- 日志 / 临时文件 ----
+*.log
+*.tmp
+*.bak
+
+# ---- 自动生成的模板 ----
+digits/
